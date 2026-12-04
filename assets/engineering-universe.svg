@@ -3,7 +3,7 @@
   <desc id="desc">A unified developer profile card combining Kunj's engineering identity, animated system architecture map, and web presence.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B14"/><stop offset=".52" stop-color="#10172A"/><stop offset="1" stop-color="#090E1A"/></linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#795BFF"/><stop offset=".52" stop-color="#20D7F5"/><stop offset="1" stop-color="#795BFF"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7C5CFC"/><stop offset=".52" stop-color="#20D7F5"/><stop offset="1" stop-color="#7C5CFC"/></linearGradient>
     <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#151F35" stop-opacity=".92"/><stop offset="1" stop-color="#0B1221" stop-opacity=".94"/></linearGradient>
     <radialGradient id="aura"><stop stop-color="#16C9ED" stop-opacity=".23"/><stop offset="1" stop-color="#16C9ED" stop-opacity="0"/></radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8EA4CC" stroke-opacity=".075" stroke-width="1"/></pattern>
@@ -13,7 +13,7 @@
   <rect x="1" y="1" width="1198" height="648" rx="26" fill="url(#bg)" stroke="#66799F" stroke-opacity=".35" stroke-width="1.5"/>
   <rect x="2" y="2" width="1196" height="646" rx="25" fill="url(#grid)"/>
   <ellipse cx="910" cy="280" rx="320" ry="270" fill="url(#aura)"/>
-  <circle cx="930" cy="265" r="155" fill="#725CFF" opacity=".09" filter="url(#glow)"/>
+  <circle cx="930" cy="265" r="155" fill="#7C5CFC" opacity=".09" filter="url(#glow)"/>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
     <rect x="54" y="42" width="1092" height="34" rx="8" fill="#111B2D" stroke="#60769B" stroke-opacity=".3"/>
