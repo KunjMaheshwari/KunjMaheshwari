@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="30" viewBox="0 0 116 30" role="img" aria-labelledby="t">
+  <title id="t">Portfolio — Kunj Maheshwari</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10172A" />
+      <stop offset="100%" stop-color="#070B14" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="114.5" height="28.5" rx="7" fill="url(#bg)" stroke="#7C5CFC" stroke-opacity="0.72" stroke-width="1.2" />
+  <rect x="0.75" y="7.5" width="2.2" height="15" rx="1.1" fill="#7C5CFC" />
+  <circle cx="15.5" cy="15" r="5.5" fill="none" stroke="#7C5CFC" stroke-width="1.25" />
+  <ellipse cx="15.5" cy="15" rx="2.5" ry="5.5" fill="none" stroke="#00D9FF" stroke-width="1.1" />
+  <line x1="10" y1="15" x2="21" y2="15" stroke="#00D9FF" stroke-width="1.1" />
+  <text x="27" y="18.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#F2F5FF">PORTFOLIO</text>
+  <text x="107" y="18.8" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#9EADC8">↗</text>
+</svg>
