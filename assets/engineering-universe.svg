@@ -3,7 +3,7 @@
   <desc id="desc">A unified developer profile card combining Kunj's engineering identity, animated system architecture map, and web presence.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B14"/><stop offset=".52" stop-color="#10172A"/><stop offset="1" stop-color="#090E1A"/></linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7C5CFC"/><stop offset=".52" stop-color="#20D7F5"/><stop offset="1" stop-color="#7C5CFC"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7C5CFC"/><stop offset=".52" stop-color="#00D9FF"/><stop offset="1" stop-color="#7C5CFC"/></linearGradient>
     <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#151F35" stop-opacity=".92"/><stop offset="1" stop-color="#0B1221" stop-opacity=".94"/></linearGradient>
     <radialGradient id="aura"><stop stop-color="#16C9ED" stop-opacity=".23"/><stop offset="1" stop-color="#16C9ED" stop-opacity="0"/></radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8EA4CC" stroke-opacity=".075" stroke-width="1"/></pattern>
@@ -24,7 +24,7 @@
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8193B6">
     <text x="64" y="126">// SOFTWARE ENGINEER · SYSTEMS BUILDER</text>
-    <text x="64" y="160" font-size="12" fill="#55D7F2">01 — IDENTITY</text>
+    <text x="64" y="160" font-size="12" fill="#00D9FF">01 — IDENTITY</text>
   </g>
   <text x="60" y="222" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700" letter-spacing="1.2" fill="#F2F5FF">KUNJ</text>
   <text x="60" y="282" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700" letter-spacing="1.2" fill="#F2F5FF">MAHESHWARI</text>
@@ -34,7 +34,7 @@
   <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
     <rect x="64" y="410" width="126" height="30" rx="15" fill="#18253A" stroke="#7C5CFC" stroke-opacity=".7"/>
     <text x="127" y="429" fill="#C9BEFF" text-anchor="middle">BACKEND</text>
-    <rect x="200" y="410" width="155" height="30" rx="15" fill="#18253A" stroke="#20D7F5" stroke-opacity=".65"/>
+    <rect x="200" y="410" width="155" height="30" rx="15" fill="#18253A" stroke="#00D9FF" stroke-opacity=".65"/>
     <text x="277" y="429" fill="#A7EDFA" text-anchor="middle">AI ENGINEERING</text>
     <rect x="365" y="410" width="151" height="30" rx="15" fill="#18253A" stroke="#7C5CFC" stroke-opacity=".7"/>
     <text x="440" y="429" fill="#C9BEFF" text-anchor="middle">SYSTEM DESIGN</text>
@@ -43,7 +43,7 @@
   <text x="64" y="504" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#9EADC8">and thoughtful developer tools.</text>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-    <text x="652" y="126" font-size="12" fill="#55D7F2">02 — SYSTEM MAP</text>
+    <text x="652" y="126" font-size="12" fill="#00D9FF">02 — SYSTEM MAP</text>
     <text x="1062" y="126" font-size="10" fill="#7184A8">LIVE SIGNAL</text>
   </g>
   <g fill="none" stroke="#60789E" stroke-opacity=".5" stroke-width="1.5">
@@ -56,13 +56,13 @@
     <path d="M755 330 900 375 1040 330" stroke-dasharray="6 10"><animate attributeName="stroke-dashoffset" from="0" to="80" dur="5.5s" repeatCount="indefinite"/></path>
     <path d="M965 215 1040 330" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="0" to="-56" dur="3.8s" repeatCount="indefinite"/></path>
   </g>
-  <g fill="#0D1729" stroke="#28D8F4" stroke-width="2.2">
+  <g fill="#0D1729" stroke="#00D9FF" stroke-width="2.2">
     <circle cx="710" cy="205" r="9"><animate attributeName="r" values="7;10;7" dur="3s" repeatCount="indefinite"/></circle>
     <circle cx="840" cy="175" r="11"/><circle cx="965" cy="215" r="9"/>
     <circle cx="1080" cy="170" r="8"/><circle cx="1040" cy="330" r="11"/>
     <circle cx="900" cy="375" r="8"/><circle cx="755" cy="330" r="9"/>
   </g>
-  <g fill="#36DDF5"><circle cx="840" cy="175" r="3"/><circle cx="1040" cy="330" r="3"/></g>
+  <g fill="#00D9FF"><circle cx="840" cy="175" r="3"/><circle cx="1040" cy="330" r="3"/></g>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#A7B7D2">
     <text x="672" y="188">REST APIs</text><text x="816" y="153">SERVICES</text><text x="948" y="197">AI AGENTS</text>
     <text x="1050" y="151">EVENTS</text><text x="1048" y="353">DATA</text><text x="858" y="400">CI / CD</text>
@@ -71,7 +71,7 @@
 
   <path d="M54 542H1146" stroke="#6B7FA4" stroke-opacity=".35"/>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-    <text x="64" y="574" font-size="12" fill="#55D7F2">03 — FIND ME AROUND THE WEB</text>
+    <text x="64" y="574" font-size="12" fill="#00D9FF">03 — FIND ME AROUND THE WEB</text>
     <text x="64" y="608" font-size="10" fill="#7184A8">OPEN CHANNELS  /  LINKS BELOW</text>
     <g font-size="11" fill="#D7E2F5">
       <rect x="370" y="566" width="112" height="34" rx="8" fill="#17243A" stroke="#7184A8" stroke-opacity=".55"/><text x="426" y="587" text-anchor="middle">GITHUB ↗</text>
