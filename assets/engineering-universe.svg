@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Kunj Maheshwari — Engineering Universe</title>
+  <desc id="desc">A dark technical landscape with a glowing system architecture network, orbiting data nodes, and animated signal paths.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B12"/><stop offset=".55" stop-color="#10152A"/><stop offset="1" stop-color="#080B12"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7C5CFC"/><stop offset=".52" stop-color="#00D9FF"/><stop offset="1" stop-color="#7C5CFC"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#00D9FF" stop-opacity=".28"/><stop offset="1" stop-color="#00D9FF" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#9AA8C8" stroke-opacity=".09" stroke-width="1"/></pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="1200" height="430" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="430" rx="22" fill="url(#grid)"/>
+  <ellipse cx="930" cy="205" rx="280" ry="220" fill="url(#glow)"/>
+  <circle cx="930" cy="205" r="120" fill="#6E5BFF" opacity=".10" filter="url(#blur)"/>
+  <g fill="none" stroke="#7283A8" stroke-opacity=".34" stroke-width="1.4">
+    <path d="M710 92 830 145 963 90 1090 160 1008 285 860 320 740 250Z"/>
+    <path d="M830 145 860 320M963 90 1008 285M710 92 740 250M1090 160 1008 285"/>
+    <path d="M830 145 1008 285M963 90 860 320M740 250 1090 160"/>
+  </g>
+  <g stroke="url(#accent)" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M710 92 830 145 963 90" stroke-dasharray="8 12"><animate attributeName="stroke-dashoffset" from="0" to="-80" dur="5s" repeatCount="indefinite"/></path>
+    <path d="M740 250 860 320 1008 285" stroke-dasharray="5 12"><animate attributeName="stroke-dashoffset" from="0" to="85" dur="6s" repeatCount="indefinite"/></path>
+    <path d="M830 145 1008 285" stroke-dasharray="3 10"><animate attributeName="stroke-dashoffset" from="0" to="-65" dur="4s" repeatCount="indefinite"/></path>
+  </g>
+  <g fill="#0C1425" stroke="#00D9FF" stroke-width="2">
+    <circle cx="710" cy="92" r="7"><animate attributeName="r" values="6;9;6" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="830" cy="145" r="10"/><circle cx="963" cy="90" r="7"/>
+    <circle cx="1090" cy="160" r="8"/><circle cx="1008" cy="285" r="10"/>
+    <circle cx="860" cy="320" r="7"/><circle cx="740" cy="250" r="8"/>
+  </g>
+  <g fill="#00D9FF" opacity=".75"><circle cx="830" cy="145" r="3"/><circle cx="1008" cy="285" r="3"/></g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#9DB0D0" opacity=".8">
+    <text x="680" y="70">API GATEWAY</text><text x="812" y="126">SERVICES</text><text x="951" y="70">AI / ML</text>
+    <text x="1080" y="143">EVENT BUS</text><text x="1018" y="309">DATA LAYER</text><text x="836" y="345">OBSERVABILITY</text>
+    <text x="675" y="274">CLIENTS</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#7C8AA8" opacity=".55">
+    <text x="68" y="60">// SYSTEMS THINKING • BUILDING IN PUBLIC</text>
+    <text x="68" y="350">const mindset = ["design", "build", "test", "improve"];</text>
+    <text x="68" y="374">while (curious) { shipSomethingMeaningful(); }</text>
+  </g>
+  <text x="66" y="165" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700" letter-spacing="1.5" fill="#F2F5FF">KUNJ MAHESHWARI</text>
+  <rect x="68" y="187" width="390" height="3" rx="2" fill="url(#accent)"/>
+  <text x="68" y="225" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2.2" fill="#B8C4DD">ENGINEERING SYSTEMS. BUILDING WHAT'S NEXT.</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8EA0C2">
+    <text x="68" y="275">BACKEND</text><circle cx="148" cy="271" r="2" fill="#00D9FF"/>
+    <text x="164" y="275">AI ENGINEERING</text><circle cx="283" cy="271" r="2" fill="#00D9FF"/>
+    <text x="299" y="275">SYSTEM DESIGN</text>
+  </g>
+  <path d="M68 300H510" stroke="#52617E" stroke-opacity=".5"/>
+  <g fill="#00D9FF"><circle cx="68" cy="300" r="3"><animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/></circle></g>
+  <g transform="translate(68 405)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#71809E">
+    <text>01 / EXPLORE</text><text x="115">02 / ARCHITECT</text><text x="255">03 / BUILD</text><text x="355">04 / VERIFY</text>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="428.5" rx="21" fill="none" stroke="#8393B8" stroke-opacity=".22"/>
+</svg>
