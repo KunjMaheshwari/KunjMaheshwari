@@ -1,16 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="card-title card-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">Kunj Maheshwari — Engineering Universe &amp; Distributed Systems Profile</title>
-  <desc id="card-desc">Unified developer control center card showcasing Kunj Maheshwari's engineering identity in backend systems, AI engineering, system design, animated distributed architecture topology, and integrated social channels.</desc>
+  <desc id="card-desc">Unified developer control center card showcasing Kunj Maheshwari's engineering identity in backend systems, AI engineering, system design and an animated distributed architecture topology.</desc>
 
   <style>
     /* Entrance animations: 'backwards' fill keeps the final state as the static render. */
-    .rise, .fade, .badge, .dock, .lbl { transform-box: fill-box; }
+    .rise, .fade, .badge, .lbl { transform-box: fill-box; }
     .rise  { animation: rise 1s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards; }
     .slide { animation: slide .9s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards; }
     .fade  { animation: fade 1.1s ease-out var(--d,0s) backwards; }
     .lbl   { animation: fade 1.2s ease-out var(--d,0s) backwards; }
     .badge { animation: rise .9s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards, glow 2.4s ease-out var(--d,0s) backwards; }
-    .dock  { animation: rise .8s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards; }
     .halo  { animation: halo 5.5s ease-in-out var(--d,0s) infinite; }
     @keyframes rise  { from { opacity: 0; transform: translateY(12px); } }
     @keyframes slide { from { opacity: 0; transform: translateX(-10px); } }
@@ -18,7 +17,7 @@
     @keyframes glow  { 0% { filter: drop-shadow(0 0 0 #00D9FF); } 35% { filter: drop-shadow(0 0 6px #00D9FF); } 100% { filter: drop-shadow(0 0 0 #00D9FF); } }
     @keyframes halo  { 0%, 100% { opacity: .05; } 50% { opacity: .38; } }
     @media (prefers-reduced-motion: reduce) {
-      .rise, .slide, .fade, .lbl, .badge, .dock, .halo { animation: none !important; }
+      .rise, .slide, .fade, .lbl, .badge, .halo { animation: none !important; }
     }
   </style>
 
@@ -95,15 +94,15 @@
     </filter>
 
     <clipPath id="cardClip">
-      <rect x="2" y="2" width="1196" height="676" rx="22" />
+      <rect x="2" y="2" width="1196" height="596" rx="22" />
     </clipPath>
   </defs>
 
   <!-- Outer Card Shell -->
   <g clip-path="url(#cardClip)">
-    <rect x="2" y="2" width="1196" height="676" rx="22" fill="url(#canvasBg)" />
-    <rect x="2" y="2" width="1196" height="676" fill="url(#microGrid)" />
-    <rect x="2" y="2" width="1196" height="676" fill="url(#macroGrid)" />
+    <rect x="2" y="2" width="1196" height="596" rx="22" fill="url(#canvasBg)" />
+    <rect x="2" y="2" width="1196" height="596" fill="url(#microGrid)" />
+    <rect x="2" y="2" width="1196" height="596" fill="url(#macroGrid)" />
 
     <!-- Ambient Engineering Universe Lighting -->
     <ellipse cx="290" cy="250" rx="340" ry="250" fill="url(#violetNebula)" />
@@ -115,12 +114,12 @@
   </g>
 
   <!-- Outer Structural Border & Precision Corner Reticles -->
-  <rect x="2" y="2" width="1196" height="676" rx="22" fill="none" stroke="#66799F" stroke-opacity="0.42" stroke-width="1.5" />
+  <rect x="2" y="2" width="1196" height="596" rx="22" fill="none" stroke="#66799F" stroke-opacity="0.42" stroke-width="1.5" />
   <g fill="none" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round">
     <path d="M 22 14 H 36 M 14 22 V 36" />
     <path d="M 1178 14 H 1164 M 1186 22 V 36" />
-    <path d="M 22 666 H 36 M 14 658 V 644" stroke="#7C5CFC" />
-    <path d="M 1178 666 H 1164 M 1186 658 V 644" stroke="#7C5CFC" />
+    <path d="M 22 586 H 36 M 14 578 V 564" stroke="#7C5CFC" />
+    <path d="M 1178 586 H 1164 M 1186 578 V 564" stroke="#7C5CFC" />
   </g>
 
   <!-- ======================================================================= -->
@@ -410,97 +409,16 @@
   </g>
 
   <!-- ======================================================================= -->
-  <!-- SECTION 03: INTEGRATED SOCIAL & DEVELOPER PRESENCE DOCK                 -->
+  <!-- FOOTER TELEMETRY BASELINE                                               -->
   <!-- ======================================================================= -->
   <g>
-    <line x1="36" y1="548" x2="1164" y2="548" stroke="#66799F" stroke-opacity="0.32" stroke-width="1" />
-    <rect x="52" y="565" width="18" height="2.5" rx="1.25" fill="#7C5CFC" />
-    <text x="78" y="570" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2" fill="#00D9FF">03 // DEVELOPER &amp; SOCIAL NETWORK</text>
-    <text x="1148" y="570" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.2" fill="#9EADC8">INTERACTIVE DOCK LINKED DIRECTLY BELOW ↓</text>
-
-    <!-- 7 Integrated Platform Channel Modules (x = 52..1148, 7 cards * 146 + 6 * 12.6 = 1097.6) -->
-    <!-- 1. GitHub (x=52, w=146) -->
-    <a class="dock" style="--d:3.00s" href="https://github.com/KunjMaheshwari" target="_blank">
-      <g>
-        <rect x="52" y="584" width="146" height="48" rx="9" fill="#10172A" stroke="#7C5CFC" stroke-opacity="0.55" stroke-width="1.1" />
-        <circle cx="68" cy="601" r="2.8" fill="#7C5CFC" />
-        <text x="78" y="604" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#9EADC8">@KunjMaheshwari</text>
-        <text x="184" y="604" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#00D9FF">↗</text>
-        <text x="65" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#F2F5FF">GITHUB</text>
-      </g>
-    </a>
-
-    <!-- 2. LinkedIn (x=210, w=146) -->
-    <a class="dock" style="--d:3.12s" href="https://linkedin.com/in/kunjm" target="_blank">
-      <g>
-        <rect x="210" y="584" width="146" height="48" rx="9" fill="#10172A" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.1" />
-        <circle cx="226" cy="601" r="2.8" fill="#00D9FF" />
-        <text x="236" y="604" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#9EADC8">in/kunjm</text>
-        <text x="342" y="604" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#00D9FF">↗</text>
-        <text x="223" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#F2F5FF">LINKEDIN</text>
-      </g>
-    </a>
-
-    <!-- 3. Portfolio (x=368, w=146) -->
-    <a class="dock" style="--d:3.24s" href="https://kunjmaheshwariportfoliowesbite.vercel.app/" target="_blank">
-      <g>
-        <rect x="368" y="584" width="146" height="48" rx="9" fill="#10172A" stroke="#7C5CFC" stroke-opacity="0.55" stroke-width="1.1" />
-        <circle cx="384" cy="601" r="2.8" fill="#7C5CFC" />
-        <text x="394" y="604" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#9EADC8">web · showcase</text>
-        <text x="500" y="604" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#00D9FF">↗</text>
-        <text x="381" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#F2F5FF">PORTFOLIO</text>
-      </g>
-    </a>
-
-    <!-- 4. LeetCode (x=526, w=146) -->
-    <a class="dock" style="--d:3.36s" href="https://leetcode.com/kunjm/" target="_blank">
-      <g>
-        <rect x="526" y="584" width="146" height="48" rx="9" fill="#10172A" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.1" />
-        <circle cx="542" cy="601" r="2.8" fill="#00D9FF" />
-        <text x="552" y="604" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#9EADC8">/kunjm</text>
-        <text x="658" y="604" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#00D9FF">↗</text>
-        <text x="539" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#F2F5FF">LEETCODE</text>
-      </g>
-    </a>
-
-    <!-- 5. TakeUForward (x=684, w=156) -->
-    <a class="dock" style="--d:3.48s" href="https://takeuforward.org/profile/kunjmaheshwari" target="_blank">
-      <g>
-        <rect x="684" y="584" width="156" height="48" rx="9" fill="#10172A" stroke="#7C5CFC" stroke-opacity="0.55" stroke-width="1.1" />
-        <circle cx="700" cy="601" r="2.8" fill="#7C5CFC" />
-        <text x="710" y="604" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#9EADC8">algorithms · dsa</text>
-        <text x="826" y="604" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#00D9FF">↗</text>
-        <text x="697" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.6" fill="#F2F5FF">TAKEUFORWARD</text>
-      </g>
-    </a>
-
-    <!-- 6. Medium (x=852, w=142) -->
-    <a class="dock" style="--d:3.60s" href="https://medium.com/@KunjMaheshwari" target="_blank">
-      <g>
-        <rect x="852" y="584" width="142" height="48" rx="9" fill="#10172A" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.1" />
-        <circle cx="868" cy="601" r="2.8" fill="#00D9FF" />
-        <text x="878" y="604" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#9EADC8">articles · blog</text>
-        <text x="980" y="604" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#00D9FF">↗</text>
-        <text x="865" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#F2F5FF">MEDIUM</text>
-      </g>
-    </a>
-
-    <!-- 7. Holopin (x=1006, w=142) -->
-    <a class="dock" style="--d:3.72s" href="https://www.holopin.io/@kunjmaheshwari#badges" target="_blank">
-      <g>
-        <rect x="1006" y="584" width="142" height="48" rx="9" fill="#10172A" stroke="#7C5CFC" stroke-opacity="0.55" stroke-width="1.1" />
-        <circle cx="1022" cy="601" r="2.8" fill="#7C5CFC" />
-        <text x="1032" y="604" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#9EADC8">open source</text>
-        <text x="1134" y="604" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#00D9FF">↗</text>
-        <text x="1019" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#F2F5FF">HOLOPIN</text>
-      </g>
-    </a>
-
-    <!-- Bottom Telemetry Baseline -->
-    <circle cx="58" cy="655" r="2.5" fill="#00D9FF">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" repeatCount="indefinite" />
-    </circle>
-    <text x="70" y="659" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#9EADC8" fill-opacity="0.82">RELIABLE BACKENDS · INTELLIGENT AGENTS · SCALABLE SYSTEMS</text>
-    <text x="1148" y="659" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#9EADC8" fill-opacity="0.82">DESIGNED FOR SCALE // KUNJ MAHESHWARI</text>
+    <line class="fade" style="--d:2.4s" x1="36" y1="550" x2="1164" y2="550" stroke="#66799F" stroke-opacity="0.32" stroke-width="1" />
+    <g class="fade" style="--d:2.6s">
+      <circle cx="58" cy="572" r="2.5" fill="#00D9FF">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" repeatCount="indefinite" />
+      </circle>
+      <text x="70" y="576" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#9EADC8" fill-opacity="0.82">RELIABLE BACKENDS · INTELLIGENT AGENTS · SCALABLE SYSTEMS</text>
+      <text x="1148" y="576" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#9EADC8" fill-opacity="0.82">DESIGNED FOR SCALE // KUNJ MAHESHWARI</text>
+    </g>
   </g>
 </svg>
