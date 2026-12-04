@@ -2,6 +2,26 @@
   <title id="card-title">Kunj Maheshwari — Engineering Universe &amp; Distributed Systems Profile</title>
   <desc id="card-desc">Unified developer control center card showcasing Kunj Maheshwari's engineering identity in backend systems, AI engineering, system design, animated distributed architecture topology, and integrated social channels.</desc>
 
+  <style>
+    /* Entrance animations: 'backwards' fill keeps the final state as the static render. */
+    .rise, .fade, .badge, .dock, .lbl { transform-box: fill-box; }
+    .rise  { animation: rise 1s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards; }
+    .slide { animation: slide .9s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards; }
+    .fade  { animation: fade 1.1s ease-out var(--d,0s) backwards; }
+    .lbl   { animation: fade 1.2s ease-out var(--d,0s) backwards; }
+    .badge { animation: rise .9s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards, glow 2.4s ease-out var(--d,0s) backwards; }
+    .dock  { animation: rise .8s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards; }
+    .halo  { animation: halo 5.5s ease-in-out var(--d,0s) infinite; }
+    @keyframes rise  { from { opacity: 0; transform: translateY(12px); } }
+    @keyframes slide { from { opacity: 0; transform: translateX(-10px); } }
+    @keyframes fade  { from { opacity: 0; } }
+    @keyframes glow  { 0% { filter: drop-shadow(0 0 0 #00D9FF); } 35% { filter: drop-shadow(0 0 6px #00D9FF); } 100% { filter: drop-shadow(0 0 0 #00D9FF); } }
+    @keyframes halo  { 0%, 100% { opacity: .05; } 50% { opacity: .38; } }
+    @media (prefers-reduced-motion: reduce) {
+      .rise, .slide, .fade, .lbl, .badge, .dock, .halo { animation: none !important; }
+    }
+  </style>
+
   <defs>
     <!-- Strict 7-Color Palette Gradients (#070B14, #10172A, #7C5CFC, #00D9FF, #F2F5FF, #9EADC8, #66799F) -->
     <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -106,7 +126,7 @@
   <!-- ======================================================================= -->
   <!-- TOP CONTROL-CENTER TELEMETRY HEADER                                     -->
   <!-- ======================================================================= -->
-  <g>
+  <g class="fade" style="--d:.1s">
     <rect x="36" y="26" width="1128" height="40" rx="10" fill="#10172A" fill-opacity="0.88" stroke="#66799F" stroke-opacity="0.34" stroke-width="1" />
 
     <!-- Live Beacon -->
@@ -133,22 +153,22 @@
   </g>
 
   <!-- Vertical Workspace Spine -->
-  <line x1="590" y1="84" x2="590" y2="534" stroke="url(#spineFade)" stroke-width="1.2" />
+  <line class="fade" style="--d:.4s" x1="590" y1="84" x2="590" y2="534" stroke="url(#spineFade)" stroke-width="1.2" />
 
   <!-- ======================================================================= -->
   <!-- SECTION 01: ENGINEERING IDENTITY (LEFT CORE)                            -->
   <!-- ======================================================================= -->
   <g>
     <!-- Section Label -->
-    <rect x="52" y="99" width="18" height="2.5" rx="1.25" fill="#00D9FF" />
-    <text x="78" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2" fill="#00D9FF">01 // ENGINEERING IDENTITY</text>
+    <g class="slide" style="--d:.2s"><rect x="52" y="99" width="18" height="2.5" rx="1.25" fill="#00D9FF" />
+    <text x="78" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2" fill="#00D9FF">01 // ENGINEERING IDENTITY</text></g>
 
     <!-- Primary Hero Name -->
-    <text x="52" y="168" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="2.2" fill="#F2F5FF">KUNJ</text>
-    <text x="52" y="230" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="1.6" fill="#F2F5FF">MAHESHWARI</text>
+    <text class="rise" style="--d:.3s" x="52" y="168" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="2.2" fill="#F2F5FF">KUNJ</text>
+    <text class="rise" style="--d:.5s" x="52" y="230" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="1.6" fill="#F2F5FF">MAHESHWARI</text>
 
     <!-- Professional Positioning -->
-    <text x="52" y="264" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.2" fill="#9EADC8">
+    <text class="rise" style="--d:.8s" x="52" y="264" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.2" fill="#9EADC8">
       Software Engineer <tspan fill="#00D9FF"> | </tspan> Backend Systems <tspan fill="#7C5CFC"> | </tspan> AI Engineering <tspan fill="#00D9FF"> | </tspan> System Design
     </text>
 
@@ -161,29 +181,35 @@
     <!-- Main Tagline Callout Module -->
     <rect x="52" y="302" width="506" height="62" rx="10" fill="url(#panelSurface)" stroke="#66799F" stroke-opacity="0.32" stroke-width="1" />
     <rect x="52" y="302" width="4" height="62" rx="2" fill="url(#vertAccent)" />
-    <text x="72" y="328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.6" fill="#F2F5FF">ENGINEERING SYSTEMS.</text>
-    <text x="72" y="351" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.6" fill="#00D9FF">BUILDING WHAT’S NEXT.</text>
+    <text class="slide" style="--d:1.1s" x="72" y="328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.6" fill="#F2F5FF">ENGINEERING SYSTEMS.</text>
+    <text class="slide" style="--d:1.5s" x="72" y="351" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.6" fill="#00D9FF">BUILDING WHAT’S NEXT.</text>
 
     <!-- Short Introduction -->
-    <text x="52" y="394" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9EADC8">Building reliable backend systems, AI-powered applications</text>
-    <text x="52" y="416" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9EADC8">and thoughtful developer tools.</text>
+    <text class="fade" style="--d:1.8s" x="52" y="394" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9EADC8">Building reliable backend systems, AI-powered applications</text>
+    <text class="fade" style="--d:2s" x="52" y="416" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9EADC8">and thoughtful developer tools.</text>
 
     <!-- Technical Focus Badges -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1">
       <!-- BACKEND -->
+<g class="badge" style="--d:2.1s">
       <rect x="52" y="442" width="124" height="34" rx="8" fill="#10172A" stroke="#7C5CFC" stroke-opacity="0.85" stroke-width="1.2" />
       <circle cx="70" cy="459" r="3.2" fill="#7C5CFC" />
       <text x="121" y="463" text-anchor="middle" fill="#F2F5FF">BACKEND</text>
+      </g>
 
       <!-- AI ENGINEERING -->
+<g class="badge" style="--d:2.3s">
       <rect x="188" y="442" width="174" height="34" rx="8" fill="#10172A" stroke="#00D9FF" stroke-opacity="0.85" stroke-width="1.2" />
       <circle cx="206" cy="459" r="3.2" fill="#00D9FF" />
       <text x="282" y="463" text-anchor="middle" fill="#F2F5FF">AI ENGINEERING</text>
+      </g>
 
       <!-- SYSTEM DESIGN -->
+<g class="badge" style="--d:2.5s">
       <rect x="374" y="442" width="166" height="34" rx="8" fill="#10172A" stroke="#7C5CFC" stroke-opacity="0.85" stroke-width="1.2" />
       <circle cx="392" cy="459" r="3.2" fill="#7C5CFC" />
       <text x="464" y="463" text-anchor="middle" fill="#F2F5FF">SYSTEM DESIGN</text>
+      </g>
     </g>
 
     <!-- Subtle Engineering Domain Strip -->
@@ -199,7 +225,7 @@
   <!-- ======================================================================= -->
   <g>
     <!-- Viewport Container -->
-    <rect x="612" y="86" width="552" height="444" rx="16" fill="url(#panelSurface)" stroke="#66799F" stroke-opacity="0.34" stroke-width="1.2" />
+    <rect class="fade" style="--d:.6s" x="612" y="86" width="552" height="444" rx="16" fill="url(#panelSurface)" stroke="#66799F" stroke-opacity="0.34" stroke-width="1.2" />
 
     <!-- Viewport Header -->
     <rect x="632" y="107" width="16" height="2.5" rx="1.25" fill="#7C5CFC" />
@@ -292,6 +318,13 @@
       </path>
     </g>
 
+    <!-- Ambient halos behind selected nodes -->
+    <g fill="none" stroke="#00D9FF" stroke-width="1.4" filter="url(#softGlow)">
+      <rect class="halo" style="--d:0s" x="828" y="288" width="128" height="68" rx="14" />
+      <rect class="halo" stroke="#7C5CFC" style="--d:1.8s" x="1008" y="170" width="128" height="64" rx="12" />
+      <rect class="halo" stroke="#7C5CFC" style="--d:3.4s" x="990" y="414" width="124" height="64" rx="12" />
+    </g>
+
     <!-- =================================================================== -->
     <!-- 7 ARCHITECTURE NODES                                                -->
     <!-- =================================================================== -->
@@ -302,8 +335,8 @@
       <rect x="646" y="246" width="36" height="2" fill="#00D9FF" />
       <circle cx="738" cy="262" r="3" fill="#00D9FF" />
       <circle cx="738" cy="282" r="3" fill="#7C5CFC" />
-      <text x="686" y="270" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F2F5FF">Clients</text>
-      <text x="686" y="287" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.8" fill="#9EADC8">WEB · CLI · SDK</text>
+      <text class="lbl" style="--d:1.20s" x="686" y="270" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F2F5FF">Clients</text>
+      <text class="lbl" style="--d:1.20s" x="686" y="287" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.8" fill="#9EADC8">WEB · CLI · SDK</text>
     </g>
 
     <!-- NODE 2: REST APIs [772..880, 176..232] -->
@@ -312,8 +345,8 @@
       <circle cx="786" cy="192" r="2.8" fill="#00D9FF">
         <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite" />
       </circle>
-      <text x="830" y="201" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F2F5FF">REST APIs</text>
-      <text x="826" y="219" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.8" fill="#00D9FF">EDGE · GATEWAY</text>
+      <text class="lbl" style="--d:1.32s" x="830" y="201" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F2F5FF">REST APIs</text>
+      <text class="lbl" style="--d:1.32s" x="826" y="219" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.8" fill="#00D9FF">EDGE · GATEWAY</text>
     </g>
 
     <!-- NODE 3: Services (Central Core Hub) [832..952, 292..352] -->
@@ -322,8 +355,8 @@
       <circle cx="848" cy="310" r="3.2" fill="#7C5CFC">
         <animate attributeName="r" values="2.5;4.2;2.5" dur="2.4s" repeatCount="indefinite" />
       </circle>
-      <text x="896" y="319" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="0.4" fill="#F2F5FF">Services</text>
-      <text x="892" y="338" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.8" fill="#00D9FF">CORE MESH · RPC</text>
+      <text class="lbl" style="--d:1.44s" x="896" y="319" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="0.4" fill="#F2F5FF">Services</text>
+      <text class="lbl" style="--d:1.44s" x="892" y="338" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.8" fill="#00D9FF">CORE MESH · RPC</text>
     </g>
 
     <!-- NODE 4: AI Agents [1012..1132, 174..230] -->
@@ -332,8 +365,8 @@
       <circle cx="1028" cy="191" r="3" fill="#7C5CFC">
         <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite" />
       </circle>
-      <text x="1076" y="199" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F2F5FF">AI Agents</text>
-      <text x="1072" y="217" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.7" fill="#9EADC8">LLM · INFERENCE</text>
+      <text class="lbl" style="--d:1.56s" x="1076" y="199" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F2F5FF">AI Agents</text>
+      <text class="lbl" style="--d:1.56s" x="1072" y="217" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.7" fill="#9EADC8">LLM · INFERENCE</text>
     </g>
 
     <!-- NODE 5: Events [1022..1132, 294..350] -->
@@ -342,16 +375,16 @@
       <circle cx="1037" cy="311" r="2.8" fill="#00D9FF">
         <animate attributeName="opacity" values="1;0.35;1" dur="3.1s" repeatCount="indefinite" />
       </circle>
-      <text x="1081" y="319" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F2F5FF">Events</text>
-      <text x="1077" y="337" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.7" fill="#9EADC8">STREAM · QUEUE</text>
+      <text class="lbl" style="--d:1.68s" x="1081" y="319" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F2F5FF">Events</text>
+      <text class="lbl" style="--d:1.68s" x="1077" y="337" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.7" fill="#9EADC8">STREAM · QUEUE</text>
     </g>
 
     <!-- NODE 6: Data [994..1110, 418..474] -->
     <g>
       <rect x="994" y="418" width="116" height="56" rx="10" fill="url(#nodeSurface)" stroke="#7C5CFC" stroke-opacity="0.78" stroke-width="1.3" />
       <circle cx="1010" cy="435" r="2.8" fill="#7C5CFC" />
-      <text x="1055" y="443" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F2F5FF">Data</text>
-      <text x="1052" y="461" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.7" fill="#00D9FF">SQL · VECTOR · KV</text>
+      <text class="lbl" style="--d:1.80s" x="1055" y="443" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F2F5FF">Data</text>
+      <text class="lbl" style="--d:1.80s" x="1052" y="461" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.7" fill="#00D9FF">SQL · VECTOR · KV</text>
     </g>
 
     <!-- NODE 7: CI/CD [684..796, 418..474] -->
@@ -361,8 +394,8 @@
       <circle cx="700" cy="435" r="2.8" fill="#00D9FF">
         <animate attributeName="opacity" values="0.4;1;0.4" dur="3.5s" repeatCount="indefinite" />
       </circle>
-      <text x="744" y="443" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F2F5FF">CI/CD</text>
-      <text x="740" y="461" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.8" fill="#9EADC8">BUILD · DEPLOY</text>
+      <text class="lbl" style="--d:1.92s" x="744" y="443" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F2F5FF">CI/CD</text>
+      <text class="lbl" style="--d:1.92s" x="740" y="461" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.8" fill="#9EADC8">BUILD · DEPLOY</text>
     </g>
 
     <!-- Architecture Viewport Telemetry Legend -->
@@ -387,7 +420,7 @@
 
     <!-- 7 Integrated Platform Channel Modules (x = 52..1148, 7 cards * 146 + 6 * 12.6 = 1097.6) -->
     <!-- 1. GitHub (x=52, w=146) -->
-    <a href="https://github.com/KunjMaheshwari" target="_blank">
+    <a class="dock" style="--d:3.00s" href="https://github.com/KunjMaheshwari" target="_blank">
       <g>
         <rect x="52" y="584" width="146" height="48" rx="9" fill="#10172A" stroke="#7C5CFC" stroke-opacity="0.55" stroke-width="1.1" />
         <circle cx="68" cy="601" r="2.8" fill="#7C5CFC" />
@@ -398,7 +431,7 @@
     </a>
 
     <!-- 2. LinkedIn (x=210, w=146) -->
-    <a href="https://linkedin.com/in/kunjm" target="_blank">
+    <a class="dock" style="--d:3.12s" href="https://linkedin.com/in/kunjm" target="_blank">
       <g>
         <rect x="210" y="584" width="146" height="48" rx="9" fill="#10172A" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.1" />
         <circle cx="226" cy="601" r="2.8" fill="#00D9FF" />
@@ -409,7 +442,7 @@
     </a>
 
     <!-- 3. Portfolio (x=368, w=146) -->
-    <a href="https://kunjmaheshwariportfoliowesbite.vercel.app/" target="_blank">
+    <a class="dock" style="--d:3.24s" href="https://kunjmaheshwariportfoliowesbite.vercel.app/" target="_blank">
       <g>
         <rect x="368" y="584" width="146" height="48" rx="9" fill="#10172A" stroke="#7C5CFC" stroke-opacity="0.55" stroke-width="1.1" />
         <circle cx="384" cy="601" r="2.8" fill="#7C5CFC" />
@@ -420,7 +453,7 @@
     </a>
 
     <!-- 4. LeetCode (x=526, w=146) -->
-    <a href="https://leetcode.com/kunjm/" target="_blank">
+    <a class="dock" style="--d:3.36s" href="https://leetcode.com/kunjm/" target="_blank">
       <g>
         <rect x="526" y="584" width="146" height="48" rx="9" fill="#10172A" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.1" />
         <circle cx="542" cy="601" r="2.8" fill="#00D9FF" />
@@ -431,7 +464,7 @@
     </a>
 
     <!-- 5. TakeUForward (x=684, w=156) -->
-    <a href="https://takeuforward.org/profile/kunjmaheshwari" target="_blank">
+    <a class="dock" style="--d:3.48s" href="https://takeuforward.org/profile/kunjmaheshwari" target="_blank">
       <g>
         <rect x="684" y="584" width="156" height="48" rx="9" fill="#10172A" stroke="#7C5CFC" stroke-opacity="0.55" stroke-width="1.1" />
         <circle cx="700" cy="601" r="2.8" fill="#7C5CFC" />
@@ -442,7 +475,7 @@
     </a>
 
     <!-- 6. Medium (x=852, w=142) -->
-    <a href="https://medium.com/@KunjMaheshwari" target="_blank">
+    <a class="dock" style="--d:3.60s" href="https://medium.com/@KunjMaheshwari" target="_blank">
       <g>
         <rect x="852" y="584" width="142" height="48" rx="9" fill="#10172A" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.1" />
         <circle cx="868" cy="601" r="2.8" fill="#00D9FF" />
@@ -453,7 +486,7 @@
     </a>
 
     <!-- 7. Holopin (x=1006, w=142) -->
-    <a href="https://www.holopin.io/@kunjmaheshwari#badges" target="_blank">
+    <a class="dock" style="--d:3.72s" href="https://www.holopin.io/@kunjmaheshwari#badges" target="_blank">
       <g>
         <rect x="1006" y="584" width="142" height="48" rx="9" fill="#10172A" stroke="#7C5CFC" stroke-opacity="0.55" stroke-width="1.1" />
         <circle cx="1022" cy="601" r="2.8" fill="#7C5CFC" />
